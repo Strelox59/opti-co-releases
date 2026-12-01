@@ -2,7 +2,7 @@
 
 **Entretenir, comprendre et réparer son PC, simplement.**
 
-Application Windows par Opti & Co pour nettoyer, surveiller et dépanner votre PC, avec des explications claires même si vous n'y connaissez rien.
+Application Windows par Opti & Co pour nettoyer, surveiller et dépanner votre PC, avec des explications claires même si vous n'y connaissez rien. Disponible en français et en anglais.
 
 > Aucun « boost FPS » magique : uniquement des réglages réels et vérifiables.
 > L'application ne fait pas d'optimisation poussée de Windows. Pour ça, il existe le service **Optimisation complète** d'Opti & Co.
@@ -24,6 +24,7 @@ C'est normal pour une nouvelle application. Cliquez sur **Informations compléme
 
 - Nettoyage système et espace à libérer
 - État du PC et utilisation en direct
+- Diagnostic « PC lent » : les causes les plus courantes, vérifiées en quelques secondes
 - Espace des disques et alerte santé
 - Réparation, dépannage rapide et réglages Windows
 - Configuration du PC (matériel, écrans, réseau)
@@ -35,14 +36,15 @@ Tout ce qu'il y a dans la Version Lite, plus :
 
 - Check-up d'entretien complet avec rappels
 - Nettoyage avancé (navigateurs, launchers…)
-- Monitoring, températures et ventilateurs
-- Outils gaming, compteur de FPS en jeu et diagnostic des plantages expliqué simplement
+- Monitoring, températures, ventilateurs et barre de monitoring sur le bord de l'écran
+- Outils gaming : compteur de FPS en jeu, profils de jeu, bilans de session à partager, test de connexion
+- Diagnostic des plantages expliqué simplement, et corrections en un clic dans « PC lent »
 - Désinstallation complète des applications, mises à jour des logiciels et gestion du démarrage
 - Gros fichiers, doublons et santé des disques (SMART)
-- Pilotes et rapport PDF
+- Pilotes (avec alerte de nouveau pilote NVIDIA), rapport PDF et suivi dans le temps
 - Tous les tutos
 
-Essai gratuit de 3 jours sur demande (un par PC). Licences au mois, sur 3 mois, à l'année ou à vie. Sans engagement et sans renouvellement automatique. Les mises à jour sont incluses quelle que soit la durée.
+Essai gratuit de 7 jours sur demande (un par PC). Licences au mois, sur 3 mois, à l'année ou à vie. Sans engagement et sans renouvellement automatique. Les mises à jour sont incluses quelle que soit la durée.
 
 ## Mises à jour
 
